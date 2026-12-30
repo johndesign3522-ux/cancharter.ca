@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --cc-sky-bright: #88bce7;
+    --cc-sky-mist: #dce7f1;
+    --cc-alabaster: #f1f4f8;
+    --cc-cobalt: #1c4b8c;
+    --cc-deep-navy: #030a1d;
+    --cc-card-navy: #07142e;
+    --cc-blue: #0076ba;
+    --cc-accent: #cc4c26;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #030a1d;
+    color: #ffffff;
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    letter-spacing: 0em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+.font-mono-tech {
+  font-family: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 0.05em;
+}
+
+/* Reference video atmospheric gradient bands */
+.sky-horizon-stage {
+  background: linear-gradient(180deg, #5d9ad4 0%, #8ec0eb 35%, #d8ecfa 78%, #edf2f7 100%);
+}
+
+.mist-alabaster-stage {
+  background: linear-gradient(180deg, #dce7f1 0%, #edf2f7 22%, #f1f4f8 82%, #7eaed9 100%);
+}
+
+.cobalt-altitude-stage {
+  background: linear-gradient(180deg, #2d6eb3 0%, #1c4b8c 45%, #0c295a 100%);
+}
+
+.midnight-fleet-stage {
+  background: linear-gradient(180deg, #0b234d 0%, #06132e 38%, #030a1d 100%);
+}
+
+.card-glass-dark {
+  background: rgba(7, 20, 46, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  backdrop-filter: blur(12px);
+  border-radius: 10px;
+}
+
+.card-light-architectural {
+  background: #ffffff;
+  border: 1px solid rgba(6, 24, 48, 0.09);
+  border-radius: 10px;
+}
+
+.btn-primary-sky {
+  background-color: #cc4c26;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.btn-primary-sky:hover {
+  background-color: #b7411e;
+  transform: translateY(-1px);
+}
+
+.btn-navy-solid {
+  background-color: #061830;
+  color: #ffffff;
+  font-weight: 600;
+  border-radius: 4px;
+  transition: background-color 0.18s ease, transform 0.18s ease;
+}
+
+.btn-navy-solid:hover {
+  background-color: #0076ba;
+}
+
+.btn-glass-light {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  color: #ffffff;
+  border-radius: 4px;
+  transition: background-color 0.18s ease, border-color 0.18s ease;
+}
+
+.btn-glass-light:hover {
+  background: rgba(255, 255, 255, 0.22);
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.input-navy {
+  background: rgba(3, 10, 29, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  border-radius: 6px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.input-navy::placeholder {
+  color: rgba(255, 255, 255, 0.48);
+}
+
+.input-navy:focus {
+  border-color: #38a3e8;
+  background: #030a1d;
+  outline: none;
+}
+
+.parallax-layer {
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
+}
